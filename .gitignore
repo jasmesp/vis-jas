@@ -1,0 +1,58 @@
+### C/C++ build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+### Build directories
+build/
+Build/
+cmake-build-*/
+out/
+bin/
+lib/
+Debug/
+Release/
+
+### CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+### Autotools
+autom4te.cache/
+aclocal.m4
+config.h
+config.log
+config.status
+Makefile
+Makefile.in
+*.la
+libtool
+
+### IDEs and editors
+.vscode/
+.idea/
+*.user
+*.suo
+*.vcxproj.user
+.clangd/
+
+### Test and coverage output
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+### OS files
+.DS_Store
+Thumbs.db
